@@ -1,0 +1,32 @@
+Question,Source,Reference Answer,Baseline Answer,Advanced Answer,Baseline Recall@5,Advanced Recall@5,Baseline MRR,Advanced MRR,Baseline Correctness,Advanced Correctness,Baseline Latency,Advanced Latency
+What is the web URL of NSBM Green University Town?,COMPUTING AWARD HANDBOOK_MOHE (2).pdf,www.nsbm.ac.lk,The web URL of NSBM Green University Town is www.nsbm.ac.lk.,The web URL of NSBM Green University Town is www.nsbm.ac.lk.,1.0,1.0,1.0,1.0,1.0,1.0,1.1319708824157715,2.6141350269317627
+What degrees are university-approved by the University Grants Commission & Ministry of Higher Education?,COMPUTING AWARD HANDBOOK_MOHE (2).pdf,"The degrees approved are: BSc in Management Information Systems (Special), BSc (Hons) in Software Engineering, BSc (Hons) in Computer Science, BSc (Hons) in Computer Networks, and BSc in Multimedia.",The information is not available in the context.,I couldn't find the answer in the uploaded documents.,0.0,0.0,0,0,0.0,0.0,1.408681869506836,4.253623962402344
+"What is the credit value of the module ""Introduction to Computer Science"" in YEAR 01?",COMPUTING AWARD HANDBOOK_MOHE (2).pdf,3,"The information is not available in the context. There is no module code or name ""Introduction to Computer Science"" in the provided context for YEAR 01.",I couldn't find the answer in the uploaded documents.,1.0,1.0,1.0,1.0,0.0,0.0,2.1180338859558105,4.704930067062378
+What is the duration of the BSc (Honours) in Computer Networks program?,COMPUTING AWARD HANDBOOK_MOHE (2).pdf,4 Years,The duration of the BSc (Honours) in Computer Networks program is 4 Years.,The duration of the BSc (Honours) in Computer Networks program is 4 Years.,1.0,1.0,1.0,1.0,1.0,1.0,1.5810139179229736,2.9958460330963135
+What is the credit value of the MM 1032 Entrepreneurship module?,COMPUTING AWARD HANDBOOK_MOHE (2).pdf,3,The credit value of the MM 1032 Entrepreneurship module is 3.,The credit value of the MM 1032 Entrepreneurship module is 3.,1.0,1.0,0.3333333333333333,0.3333333333333333,1.0,1.0,1.363468885421753,4.099447011947632
+Who is responsible for clarifying the interpretation of the rules and regulations in the handbook?,student_handbook_english.pdf,The University Grants Commission (UGC).,The University Grants Commission (UGC) is responsible for clarifying the interpretation of the rules and regulations in the handbook.,The University Grants Commission (UGC) is responsible for clarifying the interpretation of the rules and regulations in the handbook.,1.0,1.0,1.0,1.0,0.0,0.0,1.1645829677581787,2.5084030628204346
+What is the minimum eligibility requirement for admission to the Bachelor of Business Management Honours in Banking and Insurance?,student_handbook_english.pdf,At least ‘S’ grades in Accounting and Economics and the third subject from any other subjects within the Commerce Stream at the G.C.E. (Advanced Level) Examination.,At least ‘S’ grades in Accounting and Economics and the third subject from any other subjects within the Commerce Stream at the G.C.E. (Advanced Level) Examination.,At least ‘S’ grades in Accounting and Economics and the third subject from any other subjects within the Commerce Stream at the G.C.E. (Advanced Level) Examination.,1.0,1.0,1.0,1.0,1.0,1.0,2.367177963256836,4.626751899719238
+What are the minimum eligibility requirements for admission to the Bachelor of Science Honours in Sports Science & Management?,student_handbook_english.pdf,"At least ‘S’ grades in any three subjects at the G.C.E. (Advanced Level) Examination, and passing the Practical Test conducted in common to the courses of study in ‘Sports Science & Management’, ‘Sports Science’ and ‘Physical Education’.","The minimum eligibility requirements for admission to the Bachelor of Science Honours in Sports Science & Management are:
+
+* At least ‘S’ grades in any three subjects at the G.C.E. (Advanced Level) Examination.
+* In addition, candidates should have passed the Practical Test conducted in common to the courses of study in ‘Sports Science & Management’, ‘Sports Science’ and ‘Physical Education’.","The minimum eligibility requirements for admission to the Bachelor of Science Honours in Sports Science & Management are:
+
+* At least ‘S’ grades in any three subjects at the G.C.E. (Advanced Level) Examination.
+* In addition, candidates should have passed the Practical Test conducted in common to the courses of study in ‘Sports Science & Management’, ‘Sports Science’ and ‘Physical Education’.",1.0,1.0,1.0,1.0,0.5,0.5,3.0616350173950195,5.08568811416626
+What is the University of Sri Jayewardeneperura's University Code for Engineering Technology (ET)?,student_handbook_english.pdf,103C,102,The University of Sri Jayewardenepura's University Code for Engineering Technology (ET) is 102.,1.0,1.0,0.3333333333333333,0.3333333333333333,0.5,0.0,1.0972957611083984,5.05739426612854
+What is the address of the University of Peradeniya?,student_handbook_english.pdf,Peradeniya.,"The address of the University of Peradeniya is:
+
+Peradeniya.
+
+The phone numbers for the University of Peradeniya are:
+
+081 - 2388301, 2388302, 2388303, 2388304, 2388305, 2392000","The address of the University of Peradeniya is:
+
+Sripalee Campus, University of Colombo
+Wewala, Horana.
+
+Or
+
+The address of the University of Peradeniya is:
+
+Peradeniya.",1.0,1.0,1.0,1.0,0.5,0.0,2.4815590381622314,6.8858561515808105
